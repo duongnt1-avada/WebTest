@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Default starter HTML file" />
+    <title>Welcome</title>
+
+    <!-- Basic styles -->
+    <style>
+        :root { --bg: #f7f7fb; --card: #fff; --muted: #6b7280; --accent: #2563eb; }
+        html,body { height:100%; margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; background:var(--bg); color:#111; }
+        .wrap { max-width:980px; margin:48px auto; padding:24px; background:var(--card); border-radius:12px; box-shadow:0 6px 18px rgba(10,10,20,0.06); }
+        header h1 { margin:0 0 8px; font-size:1.6rem; }
+        p.lead { margin:0 0 16px; color:var(--muted); }
+        footer { margin-top:24px; color:var(--muted); font-size:0.9rem; }
+        a.button { display:inline-block; padding:8px 12px; background:var(--accent); color:#fff; text-decoration:none; border-radius:8px; }
+        pre { background:#0f1724; color:#e6eef8; padding:12px; border-radius:8px; overflow:auto; }
+    </style>
+</head>
+<body>
+    <div class="wrap" role="main">
+        <header>
+            <h1>Index</h1>
+            <p class="lead">A minimal, accessible starting HTML file.</p>
+        </header>
+
+        <section aria-labelledby="getting-started">
+            <h2 id="getting-started" style="font-size:1rem;margin-top:8px;">Getting started</h2>
+            <p>Place your content below. Basic keyboard-accessible link example:</p>
+            <p><a class="button" href="#" id="exampleBtn">Click me</a></p>
+        </section>
+
+        <section aria-labelledby="example-code" style="margin-top:16px;">
+            <h3 id="example-code" style="font-size:0.95rem;margin-bottom:8px;">Example script</h3>
+            <pre><code>&lt;script&gt;
+document.getElementById('exampleBtn')?.addEventListener('click', function (e) {
+    e.preventDefault();
+    alert('Hello — this is a default HTML file.');
+});
+&lt;/script&gt;</code></pre>
+        </section>
+
+        <footer>
+            <small>Made for WebTest — index.html</small>
+        </footer>
+    </div>
+
+    <script>
+        // Small script to demonstrate interactivity
+        document.getElementById('exampleBtn')?.addEventListener('click', function (e) {
+            e.preventDefault();
+            // Replace with your own logic
+            window.alert('Hello — this is a default HTML file.');
+        });
+    </script>
+</body>
+</html>
